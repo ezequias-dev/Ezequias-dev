@@ -2,7 +2,7 @@
 
 ## About Me
 
-I'm studying Java backend engineering and looking for my first backend development role. I build small Java projects to practice modeling business rules, validating input, and organizing code around the problems it solves. My next goal is to turn those fundamentals into REST APIs backed by PostgreSQL.
+I'm studying Java backend engineering and looking for my first backend development role. I build small Java projects to practice modeling business rules, validating input, and separating service logic from data models. My next goal is to turn those fundamentals into REST APIs backed by PostgreSQL.
 
 ## Featured Projects
 
@@ -25,9 +25,7 @@ I'm studying Java backend engineering and looking for my first backend developme
 
 ## GitHub Activity
 
-[![GitHub contribution graph for the last 31 days](https://github-readme-activity-graph.vercel.app/graph?username=ezequias-dev&days=31&bg_color=0d1522&color=c0cde0&line=62a8ff&point=9cc9ff&area=true&area_color=234877&hide_title=true&hide_border=true&radius=8&height=245)](https://github.com/ezequias-dev#js-contribution-activity-description)
-
 [![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fezequias-dev&query=%24.public_repos&label=Public%20repositories&color=285aa8&labelColor=172234)](https://github.com/ezequias-dev?tab=repositories)
 [![Stars received](https://img.shields.io/github/stars/ezequias-dev?style=flat&label=Stars%20received&color=285aa8&labelColor=172234)](https://github.com/ezequias-dev?tab=repositories&sort=stargazers)
 
-[Browse my public repositories](https://github.com/ezequias-dev?tab=repositories) · [View my contribution history](https://github.com/ezequias-dev#js-contribution-activity-description)
+[View the interactive contribution graph](https://github.com/ezequias-dev#js-contribution-activity-description)
